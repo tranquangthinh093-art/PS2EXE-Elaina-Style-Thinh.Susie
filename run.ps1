@@ -1,7 +1,7 @@
 $ErrorActionPreference = 'Stop'
-$url = 'https://raw.githubusercontent.com/tranquangthinh093-art/PS2EXE-Elaina-Style-Thinh.Susie/main/PS2EXE-Builder.ps1'
+$url = 'https://raw.githubusercontent.com/tranquangthinh093-art/PS2EXE-Elaina-Style-Thinh.Susie/main/PS2EXE-Builder%20Elaina%20Edition.ps1'
 $tempDir = Join-Path -Path $env:TEMP -ChildPath ('ps2exe_elaina_' + [Guid]::NewGuid().ToString('N'))
-$tempScript = Join-Path -Path $tempDir -ChildPath 'PS2EXE-Builder.ps1'
+$tempScript = Join-Path -Path $tempDir -ChildPath 'PS2EXE-Builder Elaina Edition.ps1'
 
 try {
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
